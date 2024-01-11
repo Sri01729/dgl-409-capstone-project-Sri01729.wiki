@@ -40,7 +40,7 @@ The urge to create something new and fresh from my hands is the one thing that a
 
 Particularly in this field, creating new websites and making the thing work as per our own interests is the dream place for me. This is the one thing that excites me and also motivates me to tackle my work.
 
-# Critiques
+# Critiques received
 
 ## Critique 1
 - Background as a quality analyst in a multinational corporation provides a solid foundation in software engineering.
