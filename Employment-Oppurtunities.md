@@ -1,22 +1,41 @@
-# Job Classifications with NOC's
+# Job Classifications
 
-## 21232 – Software Developers and Programmers
-Description: This category includes professionals engaged in software development and programming.
+1. **21231 – Software Engineers and Designers**
+   - Description: Professionals engaged in software engineering and design.
 
-## 21231 – Software Engineers and Designers
-Description: Encompasses individuals specializing in software engineering and design.
+2. **21232 – Software Developers and Programmers**
+   - Description: Individuals involved in software development and programming.
 
-## 52111 – Graphic Arts Technicians
-Description: Professionals involved in graphic arts technology, contributing to visual design and production.
+3. **52111 – Graphic Arts Technicians**
+   - Description: Technicians specializing in graphic arts, contributing to visual design and production.
 
-## 21223 – Database Analysts and Data Administrators
-Description: Includes experts responsible for analyzing databases and administering data.
+4. **21223 – Database Analysts and Data Administrators**
+   - Description: Experts responsible for analyzing databases and administering data.
 
-## 10022 – Advertising, Marketing, and Public Relations Managers
-Roles: 
-- Web Communications Manager
-- Web Marketing Manager
-Description: Managers overseeing advertising, marketing, and public relations, with specialized roles in web communications and web marketing.
+5. **10022 – Advertising, Marketing, and Public Relations Managers (Web Communications Manager, Web Marketing Manager)**
+   - Description: Managers overseeing advertising, marketing, and public relations, with specialized roles in web communications and web marketing.
+
+6. **21233 – Web Designers**
+   - Description: Professionals specializing in the design of web interfaces.
+
+7. **11202 – Professional Occupations in Advertising, Marketing, and Public Relations (Social Media Jobs)**
+   - Description: Occupations related to advertising, marketing, and public relations, including roles in social media.
+
+8. **21234 – Web Developers and Programmers**
+   - Description: Individuals involved in web development and programming.
+
+9. **41210 – College and Other Vocational Instructors | Graphic Design Instructor**
+   - Description: Instructors teaching graphic design in educational institutions.
+
+10. **52120 – Graphic Designers and Illustrators**
+    - Description: Professionals specializing in graphic design and illustration.
+
+11. **20012 - Computer and Information Systems Managers**
+    - Description: Managers overseeing computer and information systems.
+
+12. **21223 - Database Analysts and Data Administrators**
+    - Description: Experts responsible for analyzing databases and administering data.
+
 
 
 # Job Search Websites
