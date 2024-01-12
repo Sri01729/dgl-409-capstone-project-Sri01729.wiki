@@ -48,3 +48,20 @@ Description: Managers overseeing advertising, marketing, and public relations, w
 Description: Explore Full Stack Developer job opportunities with a salary of $70,000 on Indeed. This search is filtered based on specific criteria.
 
 
+## Responsibilities:
+
+- Collaborate with our team to develop and maintain cutting-edge web applications using PHP, JavaScript (JS), HTML5, and SCSS/CSS3.
+- Weekly responsibilities can vary from debugging and fixing bugs, content and style updates, modifying existing features, and developing new features.
+- Utilize your experience in creating web applications and relevant tools like fabric.js, TCPDF, or similar to enhance application functionality and create seamless user interactions.
+
+## Qualifications:
+
+- Proven experience as a Full Stack Web Developer.
+- Proficiency in PHP, JavaScript (JS), HTML5, and SCSS/CSS3.
+- Experience working with front-end technologies.
+- Experience working with relational SQL databases.
+- Experience with MVC-based frameworks (ideally Symfony).
+- Strong code reading and comprehension skills.
+- Strong problem-solving skills and meticulous attention to detail.
+- Ability to work independently and effectively in a remote work environment.
+- Excellent communication and time management skills.
