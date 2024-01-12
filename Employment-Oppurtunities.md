@@ -22,22 +22,44 @@ Description: Managers overseeing advertising, marketing, and public relations, w
 # Job Search Websites
 
 1. [Job Bank](https://www.jobbank.gc.ca/)
-   - Description: Official Canadian government job portal.
 
 2. [LinkedIn Jobs](https://www.linkedin.com/jobs)
-   - Description: Professional networking platform with a dedicated job search feature.
 
 3. [ITJobs.ca](https://www.itjobs.ca/)
-   - Description: Job portal specializing in Information Technology (IT) positions.
 
 4. [Google](https://www.google.com/)
-   - Description: General search engine where you can find various job listings.
 
 5. [Kijiji Jobs](https://www.kijiji.ca/)
-   - Description: Online classifieds platform with a section for job postings.
 
 6. [SimplyHired](https://www.simplyhired.ca/)
-   - Description: Job search engine that aggregates listings from various sources.
+
+7. [TechCareers](https://www.techcareers.com/)
+
+8. [Indeed](https://ca.indeed.com/)
+
+9. [Dice](https://www.dice.com/)
+
+10. [Glassdoor](https://www.glassdoor.ca/)
+
+11. [BC Jobs](https://www.bcjobs.ca/)
+
+12. [CyberSecJobs](https://www.cybersecjobs.com/)
+
+13. [JobList](https://www.joblist.com)
+
+14. [Monster](https://www.monster.ca/)
+
+15. [Stack Overflow Jobs](https://stackoverflow.com/jobs/companies)
+
+16. [Craigslist - Comox Valley](https://comoxvalley.craigslist.org/)
+
+17. [Workopolis](https://www.workopolis.com/en/)
+
+18. [FlexJobs](https://www.flexjobs.com/)
+
+19. [GitHub Careers](https://github.com/about/careers)
+
+20. [Google Careers](https://www.google.com/about/careers/applications/jobs/results/)
 
 
 
