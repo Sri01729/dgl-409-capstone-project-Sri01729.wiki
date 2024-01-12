@@ -39,4 +39,12 @@ Description: Managers overseeing advertising, marketing, and public relations, w
 6. [SimplyHired](https://www.simplyhired.ca/)
    - Description: Job search engine that aggregates listings from various sources.
 
-Feel free to explore these websites for job opportunities or other related information.
+
+
+# Indeed Job Search
+
+[Full Stack Developer Jobs - $70,000](https://ca.indeed.com/jobs?q=full+stack+developer+%2470%2C000&sc=0kf%3Aattr%286XQ9P%29%3B&vjk=b955ded2f0f3174d)
+
+Description: Explore Full Stack Developer job opportunities with a salary of $70,000 on Indeed. This search is filtered based on specific criteria.
+
+
