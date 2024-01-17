@@ -52,3 +52,10 @@ The weather-based playlists application will encompass functionalities like user
 To add a layer of complexity and innovation, I plan to explore the deployment of the application on cloud platforms like AWS, gaining hands-on experience in cloud-based hosting. Throughout the development process, I will adhere to best practices, ensuring scalability, security, and efficiency in the code.
 
 This project not only combines my passion for music and technology but also allows me to explore emerging technologies, cloud deployment, and the integration of third-party APIs, showcasing a comprehensive skill set as a full-stack developer.
+
+## Toggl report:
+
+![9752dfea-3973-471e-adcb-38f939554363-0](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/f943cd2c-07ce-416c-886d-c559110c6641)
+
+![27cec033-1b57-411d-9575-f616977e14fd-0](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/e8b304ae-3039-4c76-aa48-3b5bca7beaba)
+
