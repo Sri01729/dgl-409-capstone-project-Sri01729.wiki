@@ -1,4 +1,6 @@
-<img width="1134" alt="Screenshot 2024-01-22 at 10 16 11 AM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/098ff6ae-b321-4467-8690-dfafc9881a4f">
+
+<img width="1133" alt="Screenshot 2024-01-22 at 11 47 58 AM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/00caf6a0-a803-4ba8-9c8d-f6e21b3dcff6">
+
 
 # Pain Points
 
