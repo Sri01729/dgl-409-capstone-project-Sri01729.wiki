@@ -1,0 +1,9 @@
+<img width="858" alt="Screenshot 2024-01-21 at 10 52 27 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/a5a301c1-70ae-4671-9563-61e492166316">
+<img width="859" alt="Screenshot 2024-01-21 at 10 52 39 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/42ed557a-63f9-4eff-a87f-cdfe4fae9ab1">
+<img width="45" alt="Screenshot 2024-01-21 at 10 52 54 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/0ba471fb-cf32-46f0-8021-0eb7bea6c35b">
+<img width="861" alt="Screenshot 2024-01-21 at 10 53 08 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/76a8214e-68aa-4275-9ca8-0bcb6411e0c1">
+<img width="856" alt="Screenshot 2024-01-21 at 10 53 19 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/9be89d7b-d8d2-44e0-b128-92ff945c19f3">
+<img width="858" alt="Screenshot 2024-01-21 at 10 53 32 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/2db31f86-1b63-4820-80fc-fa693d6af585">
+<img width="861" alt="Screenshot 2024-01-21 at 10 53 44 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/dbb36c3e-d4a6-43aa-bcc1-a251cb15c2de">
+<img width="858" alt="Screenshot 2024-01-21 at 10 53 56 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/a264df00-194e-4375-8bd3-e51f366a51fb">
+<img width="859" alt="Screenshot 2024-01-21 at 10 54 11 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/ea671576-41c3-4de6-a7ba-ac8f149394ee">
