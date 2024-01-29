@@ -2,7 +2,7 @@
 # Ideation Revision Exercise: Community App for Drivers
 
 ## Introduction
-This document outlines my contribution to the ideation and revision process for a community app designed for drivers across various platforms. My input was focused on shaping the idea into a viable product, identifying revenue streams, and enhancing the app's features to meet the needs of its users.
+This document outlines my contribution to the ideation and revision process for a community app designed for drivers across various platforms to Narendra. My input was focused on shaping the idea into a viable product, identifying revenue streams, and enhancing the app's features to meet the needs of its users.
 
 ## Contributions
 
