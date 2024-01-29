@@ -1,1 +1,7 @@
-smaple
+![927b7bb3-fcf2-43ce-bb8d-c788f6da89bb-0](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/2f628adb-1835-486c-8222-70178a1ebd11)
+![927b7bb3-fcf2-43ce-bb8d-c788f6da89bb-1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/64d3dd53-9755-4734-a655-7f62c423db62)
+![927b7bb3-fcf2-43ce-bb8d-c788f6da89bb-2](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/5e916004-c829-49f3-ade8-1a58e858bb48)
+![927b7bb3-fcf2-43ce-bb8d-c788f6da89bb-3](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/66e04c27-c36a-406c-a134-4f38a371f5da)
+![927b7bb3-fcf2-43ce-bb8d-c788f6da89bb-4](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/a3f2bc29-3ba7-4d40-a75a-b9f8587214d1)
+![927b7bb3-fcf2-43ce-bb8d-c788f6da89bb-5](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/d0c72de9-c01d-4087-bd19-bf6e64b82c29)
+![927b7bb3-fcf2-43ce-bb8d-c788f6da89bb-6](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/315416c2-c3f2-4f66-b846-29a40c8346e9)
