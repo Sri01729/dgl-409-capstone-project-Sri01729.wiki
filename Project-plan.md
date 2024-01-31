@@ -61,8 +61,8 @@ Dhvani integrates with external APIs to enhance its service:
    - ***Tools:*** Inbuilt music data and javascript for the algorithm.
 
   #### Integrate User Feedback Mechanisms
-  - ***Objective:*** Incorporate user feedback to continuously improve the music recommendation engine.
-  - ***Implementation:*** Develop a feedback loop allowing users to rate songs, playlists, and overall satisfaction, feeding this data back into the recommendation engine for refinement.
+  - ***Objective:*** Incorporate user feedback to continuously improve the music recommendation algorithm.
+  - ***Implementation:*** Develop a feedback loop allowing users to rate songs, playlists, and overall satisfaction, feeding this data back into the recommendation algorithm for refinement.
   - ***Tools:*** JavaScript for frontend feedback mechanisms, PHP and SQL for backend data processing.
 
   ### Testing Plan
