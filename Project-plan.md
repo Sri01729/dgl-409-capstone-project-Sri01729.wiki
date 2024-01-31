@@ -140,31 +140,7 @@ The final phase involves deploying the project for public access and establishin
 - Monthly performance reviews and market trend analysis.
 
 
-## Project Overview
+<img width="926" alt="Screenshot 2024-01-30 at 8 51 39 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/66e4b2e1-ffae-4f7d-a8a5-7d5ee78ce74a">
 
-| **Project Title**           | Dhvani - Tunes for the Forecast                                                                                   |
-|-----------------------------|-------------------------------------------------------------------------------------------------------------------|
-| **Project Objective**       | Develop a music streaming service that delivers personalized playlists tailored to the user's mood and the weather. |
-
-## Tech Stack
-
-| **Component**           | **Technologies**                                                                                   |
-|-------------------------|----------------------------------------------------------------------------------------------------|
-| **Front-end**           | HTML, CSS, Bootstrap, JavaScript - For creating a responsive and visually appealing user interface |
-| **Back-end**            | PHP, SQL - For server-side operations and database management                                      |
-| **APIs**                | open-meteo.com (Weather forecasts), Google Places API (Location data)                              |
-| **AI and Machine Learning** | ChatGPT (Generate Python code for MIDI music file creation), Google Colab (MIDI file generation)  |
-| **Music Production**    | Garage Band - For music creation and editing                                                       |
-
-
-## Milestones and Schedule
-
-| **Weeks** | **Milestone**                       | **Start Date** | **End Date**   | **Tasks**                                                                                                         |
-|-----------|------------------------------------|----------------|----------------|-------------------------------------------------------------------------------------------------------------------|
-| 1-2       | MVP                                | Jan 29, 2024   | Feb 11, 2024   | - Set up Project Infrastructure (Servers, Databases)<br>- Develop Basic User Interface<br>- Implement Integration with Weather and Location APIs<br>- Basic Playlist Curation Based on Weather Data |
-| 3-5       | Features and Testing               | Feb 12, 2024   | Mar 04, 2024   | - Develop Mood Analysis Feature<br>- Enhance Playlist Customization Using Algorithm<br>- Integrate User Feedback Mechanisms<br>- Testing Plan: Unit, Integration, User Acceptance |
-| 6-8       | Delivery of First Revision         | Mar 05, 2024   | Mar 25, 2024   | - Address Issues Identified During Testing<br>- Refine UI/UX Based on User Feedback                                |
-| 9         | Delivery of Second Revision/Final Product | Mar 26, 2024   | Apr 01, 2024   | - Finalize All Pending Features<br>- Conduct Comprehensive Testing Including Security and Performance              |
-| 10        | Deployment and Archiving           | Apr 02, 2024   | Apr 08, 2024   | - Determine Deployment Platform<br>- Develop Archiving Strategy for Project Documentation and Codebase<br>- Plan for Future Access and Potential Project Expansion          |
-
+<img width="918" alt="Screenshot 2024-01-30 at 8 51 52 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/b066846d-65f4-4a11-83ad-99280d68dde8">
 
