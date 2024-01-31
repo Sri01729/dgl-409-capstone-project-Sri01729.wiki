@@ -167,5 +167,4 @@ The final phase involves deploying the project for public access and establishin
 | 9         | Delivery of Second Revision/Final Product | Mar 26, 2024   | Apr 01, 2024   | - Finalize All Pending Features<br>- Conduct Comprehensive Testing Including Security and Performance              |
 | 10        | Deployment and Archiving           | Apr 02, 2024   | Apr 08, 2024   | - Determine Deployment Platform<br>- Develop Archiving Strategy for Project Documentation and Codebase<br>- Plan for Future Access and Potential Project Expansion          |
 
-*Project start date: January 29, 2024*
 
