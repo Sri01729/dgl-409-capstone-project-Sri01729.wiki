@@ -63,3 +63,6 @@
 |-----------|-----------------------------------------------------------------|---------------------|------------------------------------------------|-----------------|
 | Security  | Test for proper permissions, login systems, and security models. | Security Audit Tools, Manual Testing | Secure application with no unauthorized access. |                 |
 
+## Test Plan Graphical Representation
+
+![diagram (1)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/91aad70a-2d10-4818-8ebb-b3209d82c0ab)
