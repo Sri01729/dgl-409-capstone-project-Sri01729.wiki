@@ -11,3 +11,5 @@ Musical components parameters based on different moods:
 | Calm         | Very Low    | Very Low   | Medium     | Very Low  |
 | Contentment  | Low         | Low        | High       | Low       |
 
+
+refernce : https://sites.tufts.edu/eeseniordesignhandbook/2015/music-mood-classification/
