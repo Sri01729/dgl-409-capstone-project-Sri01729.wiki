@@ -45,12 +45,6 @@
 | UT5          | Navigate through the app                              | 1. Open Dhvani app<br>2. Explore different sections like Playlist, Search, Settings                  | User can easily navigate and find different sections without confusion. |                 |
 | UT6         | Feedback mechanism                                    | 1. Open Dhvani app<br>2. Navigate to the Feedback section<br>3. Submit feedback                       | Feedback is submitted successfully and user receives a confirmation.  |                 |
 
-
-
-
-
-
-
 ## SEO Testing
 
 | Test Type     | Description                                      | Tools/Methods | Expected Outcome                                    | Actual Outcomes |
