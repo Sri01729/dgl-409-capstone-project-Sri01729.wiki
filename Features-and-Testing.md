@@ -39,3 +39,6 @@
 
 ## Dhvani Moodboard
 ![DHvani moodboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/ad26f70c-b03f-409c-a157-e1037c947235)
+
+## Kanban template
+![screencapture-trello-b-ze55WyeC-dhvani-features-and-testing-2024-03-05-22_15_54](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/7f285c04-0f48-4de7-8250-0c26c84042a7)
