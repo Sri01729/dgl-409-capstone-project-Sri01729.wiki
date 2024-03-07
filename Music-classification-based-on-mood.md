@@ -13,3 +13,9 @@ Musical components parameters based on different moods:
 
 
 refernce : https://sites.tufts.edu/eeseniordesignhandbook/2015/music-mood-classification/
+
+
+sad songs with vocals including these factors "1. Mood	Intensity	Timbre	Pitch	Rhythm
+Sad	Medium	Very Low	Very Low	Low
+2. Ballads, Blues, Melancholic Indie, 
+3. climate factors rainy
