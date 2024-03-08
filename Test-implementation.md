@@ -1,40 +1,65 @@
-# Dhvani Comprehensive Development and Testing Plan
+# Dhvani Test Plan
 
-## Phase 1: Feature Development
+## Quality Assurance (QA) Testing
 
-| Date        | Task                                            | Description                                                                                           |
-|-------------|-------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| March 6-7   | Sticky Button Development                       | Implement the sticky button with sub-buttons for mood, location, and weather selection.              |
-| March 8-9   | Mood-based Song Playback                        | Develop functionality for playing songs based on the selected mood.                                  |
-| March 10-11 | Weather-based Song Playback                     | Implement song selection and playback based on current weather conditions.                           |
-| March 12-13 | Location-based Song Playback                    | Develop functionality for song selection and playback based on the user's geographical location.     |
-| March 14    | Climate Description Page                        | Create a page providing climate information of the current location.                                 |
-| March 15    | Moods Description Page                          | Develop a page detailing various moods and associated music genres or vibes.                         |
-| March 16    | Location Description Page                       | Create a page offering insights into music preferences or notable genres of different locations.     |
-| March 17    | Dhvani Information Page                         | Develop a comprehensive page about Dhvani, its mission, and core values.                             |
-| March 18    | Total Songs List Page                           | Create a page listing all songs available on Dhvani, with filters and search functionality.          |
-| March 19    | Playlist Genre Description Page                 | Develop a page explaining different playlist genres and their ideal listening contexts.              |
-| March 20-21 | User Profile Page                               | Implement a user profile page allowing users to manage their preferences, playlists, and history.    |
+| Test Type     | Description                                                                           | Tools/Methods         | Expected Outcome                                  | Actual Outcomes |
+|---------------|---------------------------------------------------------------------------------------|-----------------------|----------------------------------------------------|-----------------|
+| Navigation    | Verify that all links and buttons navigate correctly.                                 | Manual Testing        | All navigational elements work as intended.        |                 |
+| Functionality | Test forms submission, modals operation, and hover states.                            | Manual Testing | Functional elements perform correctly without errors. |                 |
+| Content       | Check for spelling, image placement, and brand consistency.                           | Manual Review, Spell Check Tools | Content is error-free, images are correctly aligned, and brand style is consistent. |                 |
+| Brand Consistency | Ensure the application's visual and interactive elements are consistent. | Manual Review| Uniform appearance and behavior across all app components. |                 |
 
-## Phase 2: Testing and Quality Assurance
+## Code Validation
 
-| Date        | Testing Focus            | Tasks                                                                                   |
-|-------------|--------------------------|-----------------------------------------------------------------------------------------|
-| March 22-23 | Navigation and Functionality Testing | Verify correct navigation, forms submission, modals operation, and hover states.        |
-| March 24    | Content and Brand Consistency Testing | Review spelling, image alignment, and ensure brand consistency across the app.          |
-| March 25    | Code Validation          | Validate HTML, CSS, and JavaScript for standards compliance using validators and linting tools. |
-| March 26    | API Testing              | Test Weather Data API, Location Services API, and Authentication API.                   |
-| March 27    | UX Testing               | Conduct user testing sessions, observational testing, digital testing, and speed testing.|
-| March 28-29 | User Testing             | Execute specific user test cases (UT1 to UT6) for music playback and app navigation.    |
-| March 30    | SEO, Accessibility, and Security Testing | Perform an SEO evaluation, assess application for accessibility, and conduct security audits.|
+| Test Type     | Description                                           | Tools/Methods   | Expected Outcome                            | Actual Outcomes |
+|---------------|-------------------------------------------------------|-----------------|--------------------------------------------|-----------------|
+| Code Structure| Validate the use of semantic HTML, CSS and organization of JavaScript files. | HTML Validator, CSS Validator, Linting Tools | Code meets industry standards for semantics and organization. |                 |
 
-## Phase 3: Review, Adjustments, and Launch Preparation
+## API Testing
 
-| Date        | Task                              | Description                                                                                           |
-|-------------|-----------------------------------|-------------------------------------------------------------------------------------------------------|
-| March 31-April 1 | Review and Adjustments          | Analyze test outcomes, make necessary adjustments, and re-test as needed.                            |
-| April 2-3       | Final Testing Round             | Conduct a final round of testing across all areas to ensure all previous issues are resolved.        |
-| April 4-5       | Preparation for Launch          | Final review, adjustments based on the last round of testing, and preparation for deployment.        |
-| April 6         | Launch and Post-Launch Testing  | Monitor application performance, gather user feedback, and plan for post-launch updates.             |
+| Test Case ID | API Feature                        | Test Case Description                                      | Steps to Execute                                                                                         | Expected Outcome                                      | Actual Outcomes |
+|--------------|------------------------------------|------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|-------------------------------------------------------|-----------------|
+| AT1          | Weather Data API                   | Test retrieval of weather data based on user location      | 1. Send a request to the weather API with a known location<br>2. Validate the response data matches the location | Accurate weather data for the specified location      |                 |
+| AT2          | Location Services API              | Verify location-based music recommendations                | 1. Use the location services API to determine user's current location<br>2. Check if the music recommendations are relevant | Relevant music recommendations for the user's location |                 |
+| AT3          | User Authentication and Authorization API | Test login and access control mechanisms                 | 1. Attempt to log in with valid credentials<br>2. Try accessing restricted endpoints without proper authorization | Successful login and appropriate access control       |                 |
 
+
+
+## UX Testing
+
+| Test Type          | Description                                                    | Tools/Methods   | Expected Outcome                                               | Actual Outcomes |
+|--------------------|----------------------------------------------------------------|-----------------|-----------------------------------------------------------------|-----------------|
+| User Testing       | Conduct sessions with real users to gather feedback on usability. | Interviews, Surveys | Insights into user satisfaction and areas for improvement. |                 |
+| Observational Testing | Perform interviews to understand user interactions and preferences. | Interviews, Observation | Qualitative data on user experience and interaction patterns. |                 |
+| Digital Testing    | Utilize card sorting, tree testing, A/B testing for UX evaluation. | Digital UX Tools | Quantitative data to inform UX decisions.                      |                 |
+| Speed Testing      | Evaluate page load speed, mobile responsiveness, browser compatibility. | Lighthouse, Google PageSpeed Insights | Application performs optimally on various devices and browsers. |                 |
+
+## User Testing
+
+| Test Case ID | Test Case Description                                | Steps to Execute                                                                                       | Expected Outcome                                                      | Actual Outcomes |
+|--------------|------------------------------------------------------|--------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|-----------------|
+| UT1          | Ability to play a music                              | 1. Open Dhvani app<br>2. Browse or search for a track<br>3. Click the play button                     | Music starts playing without errors and with clear audio quality.     |                 |
+| UT2          | Select mood and play music                           | 1. Open Dhvani app<br>2. Navigate to the mood selection feature<br>3. Select a mood<br>4. Play music  | Music that matches the selected mood starts playing.                  |                 |
+| UT3          | Based on the climate play a music                    | 1. Open Dhvani app<br>2. Allow the app to access weather data<br>3. Music plays automatically         | Music that fits the current weather conditions starts playing.        |                 |
+| UT4          | Based on the location play a music                   | 1. Open Dhvani app<br>2. Allow the app to access location data<br>3. Music plays automatically        | Music that fits the current location or cultural context starts playing. |                 |
+| UT5          | Navigate through the app                              | 1. Open Dhvani app<br>2. Explore different sections like Playlist, Search, Settings                  | User can easily navigate and find different sections without confusion. |                 |
+| UT6         | Feedback mechanism                                    | 1. Open Dhvani app<br>2. Navigate to the Feedback section<br>3. Submit feedback                       | Feedback is submitted successfully and user receives a confirmation.  |                 |
+
+## SEO Testing
+
+| Test Type     | Description                                      | Tools/Methods | Expected Outcome                                    | Actual Outcomes |
+|---------------|--------------------------------------------------|---------------|------------------------------------------------------|-----------------|
+| SEO Evaluation| Examine keyword usage, meta tags, URL structure, and image alt texts. | SEO Audit Tools | Enhanced visibility in search engine results.        |                 |
+
+## Accessibility Testing
+
+| Test Type     | Description                                                           | Tools/Methods | Expected Outcome                                  | Actual Outcomes |
+|---------------|-----------------------------------------------------------------------|---------------|----------------------------------------------------|-----------------|
+| Accessibility | Assess screen reader compatibility, keyboard navigation, color contrast. | WAVE, AXE     | The application is accessible to users with diverse abilities. |                 |
+
+## Security Evaluation
+
+| Test Type | Description                                                     | Tools/Methods       | Expected Outcome                              | Actual Outcomes |
+|-----------|-----------------------------------------------------------------|---------------------|------------------------------------------------|-----------------|
+| Security  | Test for proper permissions, login systems, and security models. | Security Audit Tools, Manual Testing | Secure application with no unauthorized access. |                 |
 
