@@ -38,12 +38,12 @@
 
 | Test Case ID | Test Case Description                                | Steps to Execute                                                                                       | Expected Outcome                                                      | Actual Outcomes |
 |--------------|------------------------------------------------------|--------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|-----------------|
-| UT1          | Ability to play a music                              | 1. Open Dhvani app<br>2. Browse or search for a track<br>3. Click the play button                     | Music starts playing without errors and with clear audio quality.     |                 |
-| UT2          | Select mood and play music                           | 1. Open Dhvani app<br>2. Navigate to the mood selection feature<br>3. Select a mood<br>4. Play music  | Music that matches the selected mood starts playing.                  |                 |
-| UT3          | Based on the climate play a music                    | 1. Open Dhvani app<br>2. Allow the app to access weather data<br>3. Music plays automatically         | Music that fits the current weather conditions starts playing.        |                 |
-| UT4          | Based on the location play a music                   | 1. Open Dhvani app<br>2. Allow the app to access location data<br>3. Music plays automatically        | Music that fits the current location or cultural context starts playing. |                 |
-| UT5          | Navigate through the app                              | 1. Open Dhvani app<br>2. Explore different sections like Playlist, Search, Settings                  | User can easily navigate and find different sections without confusion. |                 |
-| UT6         | Feedback mechanism                                    | 1. Open Dhvani app<br>2. Navigate to the Feedback section<br>3. Submit feedback                       | Feedback is submitted successfully and user receives a confirmation.  |                 |
+| UT1          | Able to signup on dhvani app                              | 1. Open Dhvani app<br>2. Click signup button<br>3. Enter name, mail and password. <br> 4. Click signup                     | User details stored in the database.   |                 |
+| UT2          | Able to login                           | 1. Open Dhvani app<br>2 Enter mail and password. <br> 4. Click login  | Able to login the application                  |                 |
+| UT3          | Based on the climate play a music                    | 1. Open Dhvani app<br>2. Allow the app to access weather data<br>3. Click the sound button below        | Music that fits the current weather conditions starts playing.        |                 |
+| UT4          | Based on the location play a music                   | 1. Open Dhvani app<br>2. Allow the app to access location data<br>3. Click the sticky location icon button       | Music that fits the current location or cultural context starts playing. |                 |
+| UT5          | Song playing based on mood| 1. Open Dhvani app<br> 2. Select the mood by tuning button                  | Music that fits the mood starts playing. |                 |
+| UT6         | Current and upcoming songs display                                    | 1. Open Dhvani app<br>2. Select any mood<br>3. Now click next song button                       | Currently playing and upcoming songs will be update in the playlist card.  |                 |
 
 ## SEO Testing
 
