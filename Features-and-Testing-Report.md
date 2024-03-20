@@ -92,3 +92,37 @@ Dhvani has shown promising performance across functionality and user experience 
 ### Learnings
 
 The test results have been instrumental in pinpointing the strengths and areas for improvement within Dhvani. The insights gained highlight the importance of continuous optimization for accessibility and mobile performance to ensure an inclusive and seamless experience for all users. Moving forward, I will prioritize addressing the identified issues in color contrast, keyboard navigability, and mobile optimization, alongside refining the mood detection feature based on user feedback. These improvements are essential for achieving the goal of providing a universally accessible, fast, and highly personalized music streaming service.
+
+## 4. Project Finalization and MoSCoW Analysis
+
+As project deadline is approaching, I plan to implement a series of features and improvements that will enhance the overall user experience and solidify the service's value proposition. Below is a MoSCoW analysis that categorizes these features by their level of priority.
+
+### Future Features
+
+The following features are earmarked for implementation before the project's completion:
+
+- Enhancement of the environmental adaptation logic for more accurate playlist curation.
+- Expansion of the location-based music database to include a broader spectrum of global music.
+- Refinement of the core recommendation algorithm to improve the precision of mood-based music suggestions.
+
+### MoSCoW Analysis
+
+#### Must-Haves
+- **Personalized Music Recommendations based on Weather**: Core functionality providing music tailored to current weather conditions.
+- **Mood-based Music Recommendations**: Ensuring users receive music recommendations aligned with their current mood or emotions.
+- **Location-based Music Recommendations**: Delivering music suggestions reflecting the user's geographical location's ambiance or culture.
+
+#### Should-Haves
+- **User-Friendly Interface**: An intuitive interface that is easy to navigate, facilitating a seamless user experience and enhancing user engagement.
+
+#### Could-Haves
+- **Automatic Playlist Generation**: The ability to automatically generate playlists based on a combination of weather, mood, and location factors.
+
+#### Won't-Haves
+- **Social Sharing Features**: Social media platform integrations for sharing playlists or music recommendations are not essential for the initial MVP and can be considered for future iterations.
+- **Advanced Machine Learning Models**: While ML models can enhance recommendation accuracy, complex models requiring extensive data and resources will be deferred to prioritize speed and simplicity in the MVP.
+
+### Task Documentation
+
+Each of these tasks has been integrated into the project planning framework to ensure clear tracking and accountability. 
+<img width="1426" alt="Screenshot 2024-03-20 at 1 57 36 AM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/241e2575-01d4-464e-9e39-47b056c44215">
