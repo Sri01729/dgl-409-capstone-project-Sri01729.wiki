@@ -57,3 +57,35 @@ While significant progress has been made, there are discrepancies between some o
     - **Lesson Learned**: The development highlighted the need for more in-depth market and music industry research before setting implementation timelines, especially for features that require extensive content curation and partnership with music rights holders.
 
 These discrepancies have been instrumental in refining my approach to feature development and implementation. They have emphasized the need for continuous iteration, user feedback, and adaptability in the development process, ensuring that Dhvani evolves to meet its goals effectively.
+
+## 3. Test Plan Summary
+
+### Overview of Test Plan
+
+To ensure Dhvani provides an optimal user experience and meets the high standards for functionality, performance, and accessibility, I executed a comprehensive test plan that covered the following areas:
+
+- **Functionality Testing**: Verified that all features work as intended across different devices and browsers.
+- **Accessibility Audits**: Conducted using tools like Lighthouse to ensure the app is accessible to users with disabilities, adhering to WCAG guidelines.
+- **Speed Testing**: Utilized Google PageSpeed Insights to assess the loading times and overall performance of Dhvani on both mobile and desktop platforms.
+- **User Experience Testing**: Gathered feedback from real users to evaluate the app's usability and how intuitive the navigation and features are.
+
+### Test Results
+
+- **Functionality Testing**: Dhvani's core features, including mood detection and location-based music selection, performed well across all tested browsers and devices. However, some minor issues were identified with the environmental adaptation feature under specific conditions.
+- **Accessibility Audits**: The application scored 85 out of 100 on AXE, highlighting areas for improvement in color contrast and keyboard navigability.
+- **Speed Testing**: Dhvani achieved a score of 100 on desktop and 80 on mobile in Google PageSpeed Insights, indicating excellent desktop performance but suggesting the need for optimization on mobile devices.
+- **User Experience Testing**: Feedback was overwhelmingly positive regarding the intuitive design and functionality. Some users suggested to give user manual for the website.
+
+### Desktop and Mobile
+<img width="1068" alt="Screenshot 2024-03-20 at 12 57 19 AM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/f5d5b146-f52c-4d2d-b058-3114691df5ed">
+
+<img width="1067" alt="Screenshot 2024-03-20 at 12 57 02 AM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/0f4a34c0-4f0e-4eca-9bd0-938a49cef87e">
+
+
+### Generative AI Summary
+
+Dhvani has shown promising performance across functionality and user experience testing, with robust features that resonate well with users. Accessibility and mobile speed performance have been identified as areas needing improvement. Specifically, enhancements in color contrast, keyboard navigability, and mobile loading times are necessary to elevate the user experience to meet all accessibility standards and optimize performance across all devices.
+
+### Learnings
+
+The test results have been instrumental in pinpointing the strengths and areas for improvement within Dhvani. The insights gained highlight the importance of continuous optimization for accessibility and mobile performance to ensure an inclusive and seamless experience for all users. Moving forward, I will prioritize addressing the identified issues in color contrast, keyboard navigability, and mobile optimization, alongside refining the mood detection feature based on user feedback. These improvements are essential for achieving the goal of providing a universally accessible, fast, and highly personalized music streaming service.
