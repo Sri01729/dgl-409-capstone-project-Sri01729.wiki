@@ -125,4 +125,36 @@ The following features are earmarked for implementation before the project's com
 ### Task Documentation
 
 Each of these tasks has been integrated into the project planning framework to ensure clear tracking and accountability. 
+
 <img width="1426" alt="Screenshot 2024-03-20 at 1 57 36 AM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/241e2575-01d4-464e-9e39-47b056c44215">
+
+## 5. User Testing
+
+### Previous Learnings
+
+The insights from the last round of user testing for Dhvani revealed several areas for improvement, primarily in the realms of UI/UX and functionality:
+
+- **UI/UX Changes**: Users suggested changes to animations on login/signup pages, the location of the sound button, and the color consistency for actionable elements. There were also requests for making playlist cards entirely clickable, maintaining a consistent color scheme across all UI elements, and ensuring that the layout remains fluid and responsive to content size.
+- **Functional Enhancements**: Feedback indicated the need for disabling conflicting interactive buttons, providing clear feedback and indicators for successful actions like login, and highlighting the currently playing song. Users also reported functional issues such as unresponsive mood selections and playlist interactions.
+
+### Next Round of Testing
+
+For the next round of user testing, will implement a structured approach focusing on the usability and integration of the previous feedback:
+
+- **Comprehensive UI Testing**: Ensuring all interactive elements are intuitive and accessible, and that animations enhance the user experience without causing distractions.
+- **Consistency and Feedback**: Validating the consistency of UI elements and verifying that feedback mechanisms like success messages are clear and helpful.
+- **Functional Testing**: Testing the functionality of mood-based music recommendations, playlist interactions, and ensuring that all buttons and icons perform as expected.
+
+### Research Approach
+
+The upcoming user testing phase will be more structured and rigorous compared to the initial build-out phase, with the following methodologies:
+
+- **Participant Selection**: Engaging a diverse group of users that represent the target demographic to ensure a broad range of feedback.
+- **Usability Testing**: Conducting sessions where participants complete tasks while I will note any usability issues.
+- **Surveys and Questionnaires**: Gathering quantitative data on specific aspects of the user interface and user experience.
+- **A/B Testing**: Comparing two versions of the app to determine which features or designs perform better in terms of user engagement and satisfaction.
+
+Key areas of focus for this round of user testing include:
+
+- **Ease of Use**: Whether users can easily navigate and understand the app without instruction.
+- **Functionality**: If the core features, such as mood-based and location-based music recommendations, are working correctly and efficiently.
