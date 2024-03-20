@@ -81,7 +81,7 @@ To ensure Dhvani provides an optimal user experience and meets the high standard
 
 <img width="1067" alt="Screenshot 2024-03-20 at 12 57 02 AM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/0f4a34c0-4f0e-4eca-9bd0-938a49cef87e">
 
-<img src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/a6de8e40-c90c-43b9-a0d7-b7ac95ddd501" width="800">
+<img src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/a6de8e40-c90c-43b9-a0d7-b7ac95ddd501">
 
 <img width="1440" alt="Screenshot 2024-03-20 at 1 27 29 AM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/0a044bbf-d540-415d-a7a8-5596d574c0bc">
 
