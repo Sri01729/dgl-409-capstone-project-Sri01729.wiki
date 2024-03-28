@@ -44,3 +44,7 @@ From the dashboard and heatmap data, we can learn that:
 - Address the JavaScript errors to improve site functionality.
 - Look into enhancing the user experience for adding items to the wishlist.
 - Conduct usability testing with a focus on the mood selector and music player controls to ensure they are user-friendly.
+
+## Additional info
+### Live activity of the user
+<img width="1440" alt="Screenshot 2024-03-28 at 2 22 32 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Sri01729/assets/113390354/9c76f6e1-63c5-4d1b-92a4-3e3ada51a84a">
