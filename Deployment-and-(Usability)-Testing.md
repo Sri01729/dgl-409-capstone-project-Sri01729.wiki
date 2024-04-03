@@ -51,13 +51,6 @@ I took part in user testing sessions for my classmate's projects, providing insi
 - Nice user interface.
 - Explained the Google spreadsheet data.
 
-## User Testing 
-
-User testing has been conducted on Dhvani to gather valuable insights and feedback. Testing involved:
-
-- Participating in user testing sessions for at least three other class projects, which provided a reciprocal opportunity for comprehensive feedback and enhancement suggestions.
-- Conducting our user testing on various hardware platforms to ensure compatibility and a smooth user experience across different devices.
-
 ### Documentation of User Testing
 
 The outcomes of user testing have been meticulously documented, including:
@@ -94,10 +87,9 @@ User feedback has been instrumental in identifying areas for improvement and val
 
 Based on this feedback, Dhvani has undergone at least one iteration to address identified issues, resulting in enhancements to both functionality and user interface design.
 
-For more detailed insights into our user testing process and outcomes, please refer to our [User Testing Documentation](https://github.com/yourusername/dhvani/user-testing).
 
 ## Conclusion
 
-Through diligent development, hosting on a cPanel AWS server, thorough documentation, and comprehensive user testing, Dhvani is poised to offer a superior music streaming experience. We're committed to continuous improvement and eagerly anticipate further feedback from our users to make Dhvani even better.
+Through diligent development, hosting on a cPanel AWS server, thorough documentation, and comprehensive user testing, Dhvani is poised to offer a superior music streaming experience. I committed to continuous improvement and eagerly anticipate further feedback from the users to make Dhvani even better.
 
-For additional information or to contribute to the project, please visit our GitHub repository: [Dhvani on GitHub](https://github.com/yourusername/dhvani).
+For additional information or to contribute to the project, please visit the GitHub repository: [Dhvani on GitHub](https://dgl409.salahari.imgd.ca/dgl-409-capstone-project-Sri01729/DHVANI/).
